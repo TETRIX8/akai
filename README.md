@@ -1,4 +1,8 @@
-# FreeAI 
+# FreeAI
+
+В FreeAI три раздела — чат, рисование по описанию и озвучка текста. Запросы обрабатывает Pollinations.AI.
+
+`#чат` `#изображения` `#озвучка`
 
 [![GitHub stars](https://img.shields.io/github/stars/Azad-sl/FreeAI?style=social)](https://github.com/Azad-sl/FreeAI/stargazers)
 
